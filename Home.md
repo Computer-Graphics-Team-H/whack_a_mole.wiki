@@ -1,5 +1,6 @@
 # Commit Message Convention
 ### 1. Commit Message Structure
+By default, commit messages consist of subject/body/footer as follows
 ```
 type : subject
 body
