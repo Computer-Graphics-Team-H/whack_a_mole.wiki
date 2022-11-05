@@ -1,12 +1,17 @@
 # Pull Request
 ![](https://k.kakaocdn.net/dn/bmLHdw/btqSAT8P41o/N4JI0Yw6DhX5vZQGhukBUk/img.png)
 
-### 1. Fork from the team organization
-### 2. Enter my forked storage.
-### 3. Press the Pull Request button and select the branches to request PR.
-### 4. Write the necessary comments in the Create Pull Request
-### 5. Press Create Pull Request one more time to complete the request.
-### 6. Wait for the other person's answer or merge.
+1. Fork another person/team repository
+2. Clone forked repo to local storage
+``` 
+$ git clone https://github.com/본인레포주소.git
+```
+3. Create branch
+4. Add, commit, push after modification 
+- if not only me but also another contributor (team member) modified the source, bring the code to fetch to resolve the conflict
+5. Create Pull Request
+6. Merge Pull Request
+7. Synchronize and delete branches after Merge
 
 <br>
 
