@@ -1,3 +1,15 @@
+# Pull Request
+![](https://k.kakaocdn.net/dn/bmLHdw/btqSAT8P41o/N4JI0Yw6DhX5vZQGhukBUk/img.png)
+
+### 1. Fork from the team organization
+### 2. Enter my forked storage.
+### 3. Press the Pull Request button and select the branches to request PR.
+### 4. Write the necessary comments in the Create Pull Request
+### 5. Press Create Pull Request one more time to complete the request.
+### 6. Wait for the other person's answer or merge.
+
+<br>
+
 # Commit Message Convention
 ### 1. Commit Message Structure
 By default, commit messages consist of subject/body/footer as follows
